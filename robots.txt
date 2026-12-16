@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bkeiffer.github.io/frozen-payouts-help/sitemap.xml
