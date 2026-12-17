@@ -1,6 +1,6 @@
 # Frozen Payouts Help
 
-Static guide site for sellers whose Stripe, PayPal or Shopify Payments payouts are frozen or held. Hosted on GitHub Pages.
+Static guide site for sellers whose Stripe, PayPal, Shopify Payments or Square payouts are frozen or held, and for Depop or Poshmark sellers whose accounts are suspended. Hosted on GitHub Pages.
 
 Pages:
 - index.html
@@ -9,10 +9,9 @@ Pages:
 - paypal-account-limited-funds-held.html
 - paypal-180-day-hold.html
 - shopify-payments-account-on-hold.html
+- square-account-deactivated-transfers-suspended.html
+- depop-poshmark-account-suspended-funds-held.html
 
-The free checklist links use the placeholder `FREEBIE_URL`. After the free checklist is published on Gumroad, replace it:
-```
-grep -rl FREEBIE_URL . | xargs sed -i 's#FREEBIE_URL#<freebie gumroad url>#g'
-```
+Links to the free checklist (https://brandenkeiffer.gumroad.com/l/yxctxb) and the Frozen Funds Kit (https://brandenkeiffer.gumroad.com/l/nidnn) are already in place on every page.
 
 Analytics: GoatCounter, same account as the Agent Toolkit site (agenttoolkit.goatcounter.com). Pages here are recorded under the /frozen-payouts-help/ path.
